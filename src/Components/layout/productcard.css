@@ -3,7 +3,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
   gap: 2.5rem;
-  margin: 2.5rem;
+  margin: 1.3rem;
 }
 
 /* Product Card */
