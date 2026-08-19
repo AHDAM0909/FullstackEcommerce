@@ -19,7 +19,7 @@ const Navbar = () => {
         Home
       </Link>
 
-      <Link to="/checkout" className="tnc-navbar-link">
+      <Link to="/cart" className="tnc-navbar-link">
         Cart
       </Link>
     </div>

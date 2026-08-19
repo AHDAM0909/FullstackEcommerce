@@ -3,9 +3,7 @@ import { Link } from 'react-router-dom'
 import './productcard.css'
 
 const Productcard = ({ product }) => {
-  // // Render star rating
-  // const renderStars = (rating) => {
-  //   return '★'.repeat(rating) + '☆'.repeat(5 - rating)
+  
   
 
   return (

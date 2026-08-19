@@ -1,8 +1,9 @@
 import React from 'react'
-
+import { useParams } from 'react-router-dom';
+import { products } from '../data/product.js';
 const Products = () => {
   const {id} = useParams();
-  const product = products.find((product) => product.id === parseInt(id));
+  const product = products.find((product) =>{ return product.id === parseInt(id); });
   return (
     <div>
       {product ? (
