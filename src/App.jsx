@@ -8,6 +8,7 @@ import Home from './Pages/Home.jsx'
 import { AuthProvider } from './Context/AuthContext.jsx'
 import Navbar from './Components/layout/Navbar.jsx'
 import Productcard from './Components/layout/Productcard.jsx'
+import ProtectedRoute from './Components/ProtectedRoute.jsx'
 
 function App() {
   return (
@@ -17,8 +18,7 @@ function App() {
       <Routes>
         <Route path='signup' element={<SignUp/>} />
         <Route path='/login' element={<Login />} />
-        <Route path="/home" element={<Home />} />
-        
+        <Route path="/home" element={ <ProtectedRoute> <Home /> </ProtectedRoute> } />
       </Routes>
       </AuthProvider>
     </>

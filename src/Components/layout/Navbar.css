@@ -1,115 +1,361 @@
+/* =========================================
+   TNC NAVBAR - AURA DESIGN
+========================================= */
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* Navbar */
-.navbar {
+.tnc-navbar {
   width: 100%;
-  background-color: #fff;
-  border-bottom: 1px solid #e5e7eb;
+  background: #fdfbf7;
+  border-bottom: 1px solid #e0d5c7;
+
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 1000;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
 }
 
-/* Navbar Content */
-.navbar-container {
- 
-  height: 70px;
+.tnc-navbar-container {
+  width: 100%;
+  max-width: 1200px;
+
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 18px 30px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-/* Logo */
-.navbar-brand {
-  color: #222;
-  font-size: 24px;
-  font-weight: 700;
+/* =========================================
+   LOGO
+========================================= */
+
+.tnc-navbar-brand {
   text-decoration: none;
+
+  font-size: 32px;
+  font-weight: 300;
+
+  letter-spacing: 6px;
+
+  color: #d4a574;
+
+  font-family: Georgia, serif;
+
+  transition: all 0.3s ease;
 }
 
-/* Navigation Links */
-.navbar-links {
+.tnc-navbar-brand:hover {
+  color: #c89560;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.tnc-navbar-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 35px;
 }
 
-.navbar-link {
-  color: #333;
-  font-size: 15px;
+.tnc-navbar-link {
+  position: relative;
+
+  text-decoration: none;
+
+  font-size: 13px;
   font-weight: 500;
-  text-decoration: none;
-  transition: color 0.2s ease;
+
+  color: #555;
+
+  transition: all 0.3s ease;
 }
 
-.navbar-link:hover {
-  color: #007bff;
+.tnc-navbar-link::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -7px;
+
+  width: 0;
+  height: 2px;
+
+  background: #d4a574;
+
+  transition: width 0.3s ease;
 }
 
-/* Authentication */
-.navbar-auth {
+.tnc-navbar-link:hover {
+  color: #d4a574;
+}
+
+.tnc-navbar-link:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   AUTH
+========================================= */
+
+.tnc-navbar-auth {
   display: flex;
   align-items: center;
 }
 
-/* Login / Signup */
-.navbar-auth-links {
+.tnc-navbar-auth-links {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-/* Logged-in User */
-.navbar-user {
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.tnc-navbar-login {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 18px;
+
+  border-radius: 5px;
+
+  background: transparent;
+
+  color: #666;
+
+  border: 1px solid #e0d5c7;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+
+  text-transform: uppercase;
+
+  transition: all 0.3s ease;
+}
+
+.tnc-navbar-login:hover {
+  color: #d4a574;
+
+  border-color: #d4a574;
+
+  background: #fffbf5;
+
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   SIGNUP BUTTON
+========================================= */
+
+.tnc-navbar-signup {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 18px;
+
+  border-radius: 5px;
+
+  /* SAME DARK COLOR AS LOGIN PAGE */
+  background: #2d2d2d;
+
+  color: #ffffff;
+
+  border: 1px solid #2d2d2d;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+
+  text-transform: uppercase;
+
+  transition: all 0.3s ease;
+}
+
+.tnc-navbar-signup:hover {
+  background: #1a1a1a;
+
+  border-color: #1a1a1a;
+
+  transform: translateY(-1px);
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   LOGGED-IN USER
+========================================= */
+
+.tnc-navbar-user {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.navbar-greeting {
-  color: #555;
-  font-size: 14px;
+.tnc-navbar-greeting {
+  font-size: 12px;
+
+  color: #666;
+
+  letter-spacing: 0.3px;
 }
 
-/* Buttons */
-.btn {
-  padding: 10px 18px;
-  border: none;
-  border-radius: 6px;
+/* =========================================
+   LOGOUT
+========================================= */
 
-  font-size: 14px;
-  font-weight: 500;
+.tnc-navbar-logout {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 18px;
+
+  border-radius: 5px;
+
+  background: #2d2d2d;
+
+  color: #ffffff;
+
+  border: 1px solid #2d2d2d;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+
+  text-transform: uppercase;
 
   cursor: pointer;
-  text-decoration: none;
-  text-align: center;
 
-  transition: background-color 0.2s ease;
+  transition: all 0.3s ease;
 }
 
-/* Primary */
-.btn-primary {
-  background-color: #007bff;
-  color: #fff;
+.tnc-navbar-logout:hover {
+  background: #1a1a1a;
+
+  border-color: #1a1a1a;
+
+  transform: translateY(-1px);
 }
 
-.btn-primary:hover {
-  background-color: #0069d9;
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .tnc-navbar-container {
+    padding: 15px 20px;
+  }
+
+  .tnc-navbar-brand {
+    font-size: 27px;
+    letter-spacing: 5px;
+  }
+
+  .tnc-navbar-links {
+    gap: 20px;
+  }
+
+  .tnc-navbar-link {
+    font-size: 12px;
+  }
+
+  .tnc-navbar-login,
+  .tnc-navbar-signup,
+  .tnc-navbar-logout {
+    padding: 9px 13px;
+    font-size: 10px;
+  }
+
+  .tnc-navbar-greeting {
+    display: none;
+  }
 }
 
-/* Secondary */
-.btn-secondary {
-  background-color: #6c757d;
-  color: #fff;
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+  .tnc-navbar-container {
+    padding: 14px 15px;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+  }
+
+  .tnc-navbar-brand {
+    font-size: 25px;
+    letter-spacing: 4px;
+  }
+
+  .tnc-navbar-auth-links {
+    gap: 6px;
+  }
+
+  .tnc-navbar-links {
+    order: 3;
+
+    width: 100%;
+
+    justify-content: center;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #e0d5c7;
+  }
+
+  .tnc-navbar-login,
+  .tnc-navbar-signup {
+    padding: 8px 11px;
+
+    font-size: 9px;
+  }
 }
 
-.btn-secondary:hover {
-  background-color: #5a6268;
+/* =========================================
+   EXTRA SMALL
+========================================= */
+
+@media (max-width: 360px) {
+
+  .tnc-navbar-container {
+    padding: 12px;
+  }
+
+  .tnc-navbar-brand {
+    font-size: 22px;
+    letter-spacing: 3px;
+  }
+
+  .tnc-navbar-links {
+    gap: 16px;
+  }
+
+  .tnc-navbar-login,
+  .tnc-navbar-signup {
+    padding: 8px 9px;
+
+    font-size: 8px;
+  }
 }

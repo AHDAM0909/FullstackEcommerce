@@ -1,14 +1,286 @@
-*{
+/* TNC Login - AURA Design */
+
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-.auth-form1{
-  margin: 10rem auto;
-  max-width: 400px;
-  background: #fff;
-  padding: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tnc-login-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8dcc8 0%, #f5f0e8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.tnc-login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #fdfbf7;
+  border-radius: 20px;
+  padding: 60px 45px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+  border: 12px solid #e8dcc8;
+}
+
+/* Header */
+.tnc-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tnc-logo {
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 8px;
+  color: #d4a574;
+  margin-bottom: 8px;
+  font-family: 'Georgia', serif;
+}
+
+.tnc-tagline {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+/* Tabs */
+.tnc-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #e0d5c7;
+  padding-bottom: 15px;
+}
+
+.tnc-tab {
+  font-size: 14px;
+  color: #999;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.tnc-tab.active {
+  color: #333;
+  border-bottom-color: #d4a574;
+}
+
+.tnc-tab:hover:not(.active) {
+  color: #666;
+}
+
+/* Form */
+.tnc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Form Group */
+.tnc-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tnc-form-label {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.tnc-form-input {
+  padding: 12px 15px;
+  border: 1px solid #e0d5c7;
+  border-radius: 4px;
+  font-size: 13px;
+  background: #fdfbf7;
+  color: #333;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.tnc-form-input::placeholder {
+  color: #bbb;
+}
+
+.tnc-form-input:focus {
+  outline: none;
+  border-color: #d4a574;
+  background: #fffbf5;
+  box-shadow: 0 0 0 2px rgba(212, 165, 116, 0.1);
+}
+
+/* Forgot Password */
+.tnc-forgot-password {
+  text-align: right;
+  margin-top: -10px;
+}
+
+.tnc-forgot-password a {
+  font-size: 12px;
+  color: #d4a574;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.tnc-forgot-password a:hover {
+  color: #c89560;
+}
+
+/* Submit Button */
+.tnc-submit-button {
+  padding: 14px;
+  background: #2d2d2d;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.tnc-submit-button:hover:not(:disabled) {
+  background: #1a1a1a;
+  transform: translateY(-1px);
+}
+
+.tnc-submit-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.tnc-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Divider */
+.tnc-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.tnc-divider-line {
+  flex: 1;
+  height: 1px;
+  background: #e0d5c7;
+}
+
+.tnc-divider-text {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* Social Login */
+.tnc-social-login {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.tnc-social-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #e0d5c7;
+  background: #fdfbf7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.tnc-social-button:hover {
+  border-color: #d4a574;
+  background: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tnc-social-icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* Signup Prompt */
+.tnc-signup-prompt {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  margin-top: 20px;
+}
+
+.tnc-signup-link {
+  color: #d4a574;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.tnc-signup-link:hover {
+  color: #c89560;
+}
+
+/* Register Placeholder */
+.tnc-register-placeholder {
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tnc-register-placeholder p {
+  color: #999;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .tnc-login-card {
+    padding: 40px 30px;
+    border-width: 8px;
+  }
+
+  .tnc-logo {
+    font-size: 36px;
+    letter-spacing: 6px;
+  }
+
+  .tnc-tabs {
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .tnc-form {
+    gap: 15px;
+  }
 }

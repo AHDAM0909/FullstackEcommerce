@@ -1,8 +1,4 @@
-/* ============================================
-   HOME PAGE - HERO SECTION
-   ============================================ */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap');
+/* TNC Home - AURA Design */
 
 * {
   margin: 0;
@@ -10,254 +6,191 @@
   box-sizing: border-box;
 }
 
-:root {
-  --primary: #6366f1;
-  --primary-dark: #4f46e5;
-  --secondary: #ec4899;
-  --bg-light: #f8fafc;
-  --text-dark: #1e293b;
-  --text-gray: #64748b;
-  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
 body {
-  font-family: 'Inter', sans-serif;
-  background-color: var(--bg-light);
-  color: var(--text-dark);
-  line-height: 1.6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* ============================================
+/* =========================
    HOME CONTAINER
-   ============================================ */
+========================= */
 
 .home-container {
   width: 100%;
-  min-height: 50vh;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #e8dcc8 0%,
+    #f5f0e8 100%
+  );
+  color: #333;
 }
 
-/* ============================================
-   HERO SECTION
-   ============================================ */
+/* =========================
+   HERO
+========================= */
 
 .home-hero {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-  padding: 120px 20px;
-  text-align: center;
-  color: white;
-  position: relative;
-  overflow: hidden;
-  min-height: 600px;
+  width: 100%;
+  padding: 80px 20px;
+
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+
+  text-align: center;
+
+  background: #fdfbf7;
+
+  border-bottom: 1px solid #e0d5c7;
 }
 
-/* Animated background elements */
-.home-hero::before {
-  content: '';
-  position: absolute;
-  width: 400px;
-  height: 400px;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 50%;
-  top: -150px;
-  right: -100px;
-  animation: float 6s ease-in-out infinite;
-}
-
-.home-hero::after {
-  content: '';
-  position: absolute;
-  width: 300px;
-  height: 300px;
-  background: rgba(255, 255, 255, 0.08);
-  border-radius: 50%;
-  bottom: -100px;
-  left: -100px;
-  animation: float 8s ease-in-out infinite reverse;
-}
-
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(20px);
-  }
-}
-
-.home-hero-content {
-  position: relative;
-  z-index: 1;
-  max-width: 700px;
-}
-
-/* Hero Title */
 .home-title {
-  font-family: 'Poppins', sans-serif;
-  font-size: 64px;
-  font-weight: 700;
-  margin-bottom: 20px;
-  letter-spacing: -1.5px;
-  line-height: 1.1;
-  animation: slideInDown 0.8s ease-out;
-}
-
-/* Hero Subtitle */
-.home-subtitle {
-  font-size: 18px;
+  font-size: 48px;
   font-weight: 300;
+  letter-spacing: 4px;
+
+  color: #d4a574;
+
+  font-family: 'Georgia', serif;
+
+  margin-bottom: 15px;
+}
+
+.home-subtitle {
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #999;
+}
+
+/* =========================
+   PRODUCTS CONTAINER
+========================= */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 60px 25px;
+}
+
+.page-title {
+  text-align: center;
+
+  font-size: 30px;
+  font-weight: 400;
+
+  color: #333;
+
+  letter-spacing: 1px;
+
   margin-bottom: 40px;
-  opacity: 0.95;
-  line-height: 1.8;
-  animation: slideInUp 0.8s ease-out 0.2s both;
 }
 
-/* Hero Buttons */
-.hero-buttons {
-  display: flex;
-  gap: 15px;
-  justify-content: center;
-  flex-wrap: wrap;
-  animation: slideInUp 0.8s ease-out 0.4s both;
+/* =========================
+   PRODUCT GRID
+========================= */
+
+.product-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
 }
 
-.hero-btn {
-  padding: 14px 40px;
-  font-size: 16px;
-  font-weight: 600;
-  border: none;
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product-grid > * {
+  background: #fdfbf7;
+
+  border: 1px solid #e0d5c7;
+
   border-radius: 8px;
-  cursor: pointer;
-  transition: var(--transition);
-  text-decoration: none;
-  display: inline-block;
-  font-family: 'Inter', sans-serif;
+
+  overflow: hidden;
+
+  transition: all 0.3s ease;
 }
 
-.hero-btn-primary {
-  background: white;
-  color: #667eea;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+.product-grid > *:hover {
+  transform: translateY(-5px);
+
+  border-color: #d4a574;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-.hero-btn-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-}
+/* =========================
+   RESPONSIVE
+========================= */
 
-.hero-btn-secondary {
-  background: transparent;
-  color: white;
-  border: 2px solid white;
-}
-
-.hero-btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.1);
-  transform: translateY(-3px);
-}
-
-/* Animations */
-@keyframes slideInDown {
-  from {
-    opacity: 0;
-    transform: translateY(-40px);
+@media (max-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
-@keyframes slideInUp {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ============================================
-   RESPONSIVE DESIGN
-   ============================================ */
-
-@media (max-width: 1024px) {
   .home-title {
-    font-size: 48px;
-  }
-
-  .home-subtitle {
-    font-size: 16px;
+    font-size: 42px;
   }
 }
 
 @media (max-width: 768px) {
   .home-hero {
-    padding: 80px 20px;
-    min-height: 500px;
+    padding: 60px 20px;
   }
 
   .home-title {
     font-size: 36px;
-    margin-bottom: 15px;
+    letter-spacing: 3px;
   }
 
   .home-subtitle {
-    font-size: 15px;
+    font-size: 13px;
+  }
+
+  .container {
+    padding: 45px 20px;
+  }
+
+  .page-title {
+    font-size: 26px;
     margin-bottom: 30px;
   }
 
-  .hero-buttons {
-    flex-direction: column;
-  }
-
-  .hero-btn {
-    width: 100%;
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
   }
 }
 
 @media (max-width: 480px) {
   .home-hero {
-    padding: 60px 16px;
-    min-height: auto;
+    padding: 50px 20px;
   }
 
   .home-title {
-    font-size: 28px;
+    font-size: 30px;
+    letter-spacing: 2px;
   }
 
   .home-subtitle {
-    font-size: 14px;
+    font-size: 12px;
   }
 
-  .hero-btn {
-    font-size: 14px;
-    padding: 12px 30px;
+  .container {
+    padding: 40px 15px;
   }
-}
 
-/* ============================================
-   ACCESSIBILITY
-   ============================================ */
-
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+  .page-title {
+    font-size: 23px;
   }
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-light: #0f172a;
-    --text-dark: #f1f5f9;
+  .product-grid {
+    grid-template-columns: 1fr;
   }
 }
